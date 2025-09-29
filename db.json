@@ -1,0 +1,32 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "nombre": "Samuel",
+      "password": "1234"
+    },
+    {
+      "id": "2",
+      "nombre": "Maria",
+      "password": "5678"
+    },
+    {
+      "id": "3",
+      "nombre": "Johann",
+      "password": "2717"
+    },
+    {
+      "id": "4",
+      "nombre": "Dylan",
+      "password": "holita"
+    }
+  ],
+  "tareas": [
+    {
+      "id": "1",
+      "author": "Samuel",
+      "text": "Primera tarea",
+      "completed": false
+    }
+  ]
+}
